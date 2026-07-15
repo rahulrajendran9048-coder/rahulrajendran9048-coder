@@ -7,39 +7,23 @@
 
 ## 🚀 About Me
 
-I'm a Computer Science (AI) student passionate about building AI-powered applications and solving real-world problems through software.
+I'm a Computer Science (AI) student passionate about Artificial Intelligence, Machine Learning, and Cloud Computing.
 
-- 🤖 AI & Machine Learning Enthusiast
+Currently, I'm strengthening my programming fundamentals and building projects to improve my software development skills.
+
+- 🤖 Interested in AI & Machine Learning
 - ☁️ Exploring Cloud Computing
-- 🌐 Full-Stack Developer
 - 💻 Learning Data Structures & Algorithms
-- 🚀 Always building and learning
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### Web Development
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+- 📚 Always eager to learn new technologies
 
 ---
 
 ## 🌱 Currently Learning
 
-- Machine Learning
-- AWS Cloud
+- Python
+- C Programming
 - Data Structures & Algorithms
-- Backend Development
+- Machine Learning Fundamentals
 
 ---
 
@@ -47,28 +31,32 @@ I'm a Computer Science (AI) student passionate about building AI-powered applica
 
 ### 📚 NoteSphere
 
-> AI-powered Engineering Notes Generator
+An AI-powered Engineering Notes Generator built as an **AI-assisted learning project**.
 
-- AI-generated notes
-- Modern React UI
-- Google Gemini API
-- Cloud Deployment
+Through this project, I gained experience with:
+
+- AI-assisted software development
+- Working with APIs
+- Understanding frontend & backend integration
+- Cloud deployment fundamentals
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 Goals for 2026
 
-![Rahul's GitHub stats](https://github-readme-stats.vercel.app/api?username=rahulrajendran9048-coder&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahulrajendran9048-coder&layout=compact&theme=github_dark)
+- Master Python
+- Learn Machine Learning
+- Improve Data Structures & Algorithms
+- Build more real-world projects
+- Explore AWS Cloud Computing
 
 ---
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn https://www.linkedin.com/in/rahul-raj-r-b8a324394/
-- 📧 rahulrajendran9048@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/rahul-raj-r-b8a324394/
+- 📧 Email: rahulrajendran9048@gmail.com
 
 ---
 
-⭐ *Building impactful software with AI, Machine Learning & Cloud Computing.*
+⭐ *Learning something new every day.*
